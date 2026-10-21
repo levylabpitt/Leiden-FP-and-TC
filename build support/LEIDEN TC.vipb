@@ -1,7 +1,7 @@
-<VI_Package_Builder_Settings Version="2018" Created_Date="2021-10-19 10:36:22" Modified_Date="2026-10-07 20:46:08" Creator="Patrick Irvin" Comments="" ID="d2b6913a2865bac88e712759a6f2b606">
+<VI_Package_Builder_Settings Version="2018" Created_Date="2021-10-19 10:36:22" Modified_Date="2026-10-21 11:47:04" Creator="Patrick Irvin" Comments="" ID="38004d9fc77d06ffed534ec232ef0d8e">
   <Library_General_Settings>
     <Package_File_Name>LevyLab_lib_Leiden_TC</Package_File_Name>
-    <Library_Version>4.61.10.17</Library_Version>
+    <Library_Version>4.61.11.18</Library_Version>
     <Auto_Increment_Version>false</Auto_Increment_Version>
     <Library_Source_Folder>..\src\version\TC</Library_Source_Folder>
     <Library_Output_Folder>..\builds\Package</Library_Output_Folder>
@@ -34,10 +34,9 @@
       <Copyright/>
       <Packager/>
       <URL/>
-      <Release_Notes>setHeater now requires mA
-getHeater returns mA
-getTemperature returns mK
-HELP for above commands are updated to reflect proper units</Release_Notes>
+      <Release_Notes>getTemperature returns temperature in K not mK
+
+built with RemoteControl.ZMQ 1.5.4/labview-zmq 3.7.1</Release_Notes>
     </Description>
     <Destinations>
       <Toolkit_VIs>
@@ -216,7 +215,7 @@ HELP for above commands are updated to reflect proper units</Release_Notes>
         <Path>..\src\version\TC\TC-Version.vi</Path>
         <VI_Title/>
       </Items_Data>
-      <GUID>9FFA6E6623484851D0AD068EA5EB7B4C</GUID>
+      <GUID>3BF963D34EE62177EFFEA5D5DA661898</GUID>
     </Functions_Palette_Data>
   </Library_Palette_Definition>
 </VI_Package_Builder_Settings>
