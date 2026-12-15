@@ -38,7 +38,7 @@ Leiden-FP
 |
 +---\build support\             
 |   |
-|   +---FP Post Build.vi        #Run to turn create a one file installer
+|   +---fp.cfg                  #Build config for FP - see BUILDING.md
 |
 +---\builds\Latest              #Find the latest single file installer files here
 
@@ -46,14 +46,16 @@ Leiden-FP
 
 ### Building a new version
 
-0. *Make sure you are using LabVIEW 2013*
+0. *Use LabVIEW 2019 32-bit*
 1. Get new source files from Leiden Cryogenics
 2. Unzip source file and find the "1. Sources" folder
 3. *Replace* the "1. Sources" folder in "\Project\src\"
 
 ![](images/FP/FP-Copy-1-Sources.gif)
 
-4. Open a backup copy of FrontPanel-X-backup.vi to see how to modify the new FrontPanel.vi
+4. Run `build support\Remove OpenG Tools from llb.vi` on the new "1. Sources" folder. It removes the OpenG and MGI VIs that Leiden embeds in their `.llb` files, so the sources link to the installed packages instead. Do this once per import of new Leiden sources.
+
+5. Open a backup copy of FrontPanel-X-backup.vi to see how to modify the new FrontPanel.vi
 
 ![](images/FP/FP-Project-Explorer-1.png)
 
@@ -65,13 +67,6 @@ Leiden-FP
 
 ![image](https://github.com/user-attachments/assets/660077d5-1ef0-4efb-b58c-430d78f453e5)
 
-5. Save all
-6. Increment version number and build the Application under "Build Specifications" in the Project Explorer
-7. Increment version number and build the Installer under "Build Specifications" in the Project Explorer
-
-![](images/FP/FP-Project-Explorer-2.png)
-
-8. Run "FP Post Build.vi" with version numbers matching the builds above
-
-![](images/FP/FP-Post-Build.gif)
+6. Save all
+7. Build and release with `Build ALL.bat` - see [BUILDING.md](BUILDING.md). The build sets the version numbers in the build specifications and produces the single-file installer, so there is no manual build or post-build step any more.
 

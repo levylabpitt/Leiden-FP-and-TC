@@ -15,11 +15,15 @@ FP is a LabVIEW program for controlling and monitoring the gas handling system a
 
 ## Installation
 
-Download the latest installer files [here](https://github.com/levylabpitt/Leiden-FP-and-TC/releases/latest).
+Download the installer from the [releases page](https://github.com/levylabpitt/Leiden-FP-and-TC/releases): the latest `LEIDEN FP` release for FrontPanel, the latest `LEIDEN TC` release for TC. FP, TC and the API package are released separately, so the release GitHub marks "Latest" is just whichever was released most recently.
 
 ## Usage
 
 See documentation _here_ (TC.pdf?)
+
+## Building
+
+FP, TC and the LEIDEN API package are built and released with `Build ALL.bat`. See [docs/BUILDING.md](docs/BUILDING.md).
 
 ## Contributing
 
@@ -27,8 +31,8 @@ See documentation _here_ (TC.pdf?)
 - [FP Instructions](https://github.com/levylabpitt/Leiden-FP-and-TC/blob/main/docs/CONTRIBUTING(FP).md) (ca. 2/2025)
 
 ## Authors
-- Sasha Usenko (sasha@leidencryogenics.com) is the author of the TC project
-- Patrick Irvin (p.irvin@levylab.org) has contributed code to log data to a PGSQL database and to build the single file installer
+- Sasha Usenko (sasha@leidencryogenics.com) is the author of the FrontPanel and TC project
+- Patrick Irvin (p.irvin@levylab.org) has contributed code to log data to a PGSQL database, added remote control methods (via ZMQ server), and build the Inno Setup installer.
 
 ## License
 [BSD-3](https://choosealicense.com/licenses/bsd-3-clause/)
