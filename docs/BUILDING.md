@@ -24,7 +24,7 @@ The builds are run by `build.bat`, the shared build script that the Build Suppor
 1. **Commit your work.** The release step runs `git add -A`, so anything left in the working tree goes into the release commit.
 2. **Bring local `main` up to date with origin.** Otherwise the push fails partway through, after the release commit is already made.
 3. **Write the release notes** in each `.vipb` you are releasing (open it in VIPM, Release Notes). They become the GitHub release body. They do not clear themselves, so last release's notes ship again unless you replace them.
-4. **Set the version** in the same place if it changes. `major.minor.patch` is yours to set. The build number is bumped automatically after every build, so the `.vipb` always holds the next build's version.
+4. **Bump the patch number** in the same place if the release needs one. Major and minor are not changed. The build number is bumped automatically after every build, so the `.vipb` always holds the next build's version.
 5. **Save your work and close LabVIEW.** The build closes every running LabVIEW first. If one does not exit within 90 seconds (an unsaved-changes dialog, for example), it is force-closed and the unsaved work is lost.
 
 ## Building

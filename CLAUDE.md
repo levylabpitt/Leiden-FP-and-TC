@@ -16,6 +16,7 @@ The procedure is in [docs/BUILDING.md](docs/BUILDING.md). In short: `"Build ALL.
 
 - **There is deliberately no `build.cfg`.** The user renamed it to `fp.cfg` because a default that silently meant FP was confusing. So bare `build.bat "<repo>"`, `build_all.bat` and the Patrick Builder GUI cannot build this repo; always name the config.
 - **Everything builds 32-bit, LabVIEW 2019.** TC must, because of the CQS CIN (`32-64.txt`). `api.cfg` and `fp.cfg` pin `LVBIT=32`; `tc.cfg` takes it from the `.vipb`.
+- **Only the patch and build numbers change.** Versions are `major.minor.patch.build`; major and minor stay fixed (FP 4.57, TC 4.61, API 0.0). The user bumps patch by hand in VIPM, the build bumps the build number. Never suggest a major or minor bump.
 - **Tags before September 2026 are bare or ad hoc** (`4.57.8.11`, `TC_4.61.6.10`, `TC_..-FP_..-LCAPI_..`). The prefixed ones are the current scheme.
 - **`api/` tags from October 2026 have no GitHub release.** `api/0.0.6.13` and `api/0.0.7.14` were tagged on the same merge commits as the FP releases, and there is no `Release api/...` commit, so they did not go through `build.bat`'s release step.
 - **`releases/latest` alternates between products**, since it is per repo. Do not link users to it.
